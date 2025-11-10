@@ -1,0 +1,17 @@
+body {
+    background-color: #f0fff4;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    color: #003d0f;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #008037;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    color: #444;
+}

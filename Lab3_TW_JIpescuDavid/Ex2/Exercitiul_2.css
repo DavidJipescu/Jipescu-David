@@ -1,0 +1,21 @@
+body {
+    background-color: #eef6ff;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    color: #002b5b;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #004aad;
+    margin-bottom: 40px;
+}
+
+#rezultat {
+    font-size: 1.5em;
+    padding: 20px;
+    border: 2px solid #004aad;
+    border-radius: 10px;
+    display: inline-block;
+    background-color: #cce5ff;
+}
